@@ -1,21 +1,15 @@
-h1. Collections API
+# Collections API
 
-{{toc}}
+## Locations
 
-h1. Locations
+Lambda name(s): Geocore-lambda-collections-XYZ
+CloudFormation: https://github.com/Canadian-Geospatial-Platform/geocore/blob/main/docs/cloudformation/geocore-stack.yml
 
-Lambda name(s):
-Development (note: aws data wrangler layer dependency): 
-"@geocore-collections-identification@":https://ca-central-1.console.aws.amazon.com/lambda/home?region=ca-central-1#/functions/geocore-collections-identification?tab=code
-
-CloudFormation: 
-"@geocore-LambdaCollections-hCGAXtzdpwG1@":https://ca-central-1.console.aws.amazon.com/lambda/home?region=ca-central-1#/functions/geocore-LambdaCollections-hCGAXtzdpwG1?tab=code
-
-h1. Test Cases
+## Test Cases
 
 Usage: collections?id=$SOME_UUID
 
-h2. Example case 1, no parameters provided: collections?
+### Example case 1, no parameters provided: collections?
 
 <pre>
 {
@@ -24,7 +18,7 @@ h2. Example case 1, no parameters provided: collections?
 }
 </pre>
 
-h2. Example case 2, searching for a non-existing record: collections?id=ASDF
+### Example case 2, searching for a non-existing record: collections?id=ASDF
 
 
 <pre>
@@ -37,7 +31,7 @@ h2. Example case 2, searching for a non-existing record: collections?id=ASDF
 }
 </pre>
 
-h2. Example case 3, searching for a child record: collections?id=9cad712a-5ac5-4248-b7d7-2db1a3892509
+### Example case 3, searching for a child record: collections?id=9cad712a-5ac5-4248-b7d7-2db1a3892509
 
 <pre>
 {
@@ -68,7 +62,7 @@ h2. Example case 3, searching for a child record: collections?id=9cad712a-5ac5-4
 }
 </pre>
 
-h2. Example case 4, searching for a parent record: collections?id=08b810c2-7c81-40f1-adb1-c32c8a2c9f50
+### Example case 4, searching for a parent record: collections?id=08b810c2-7c81-40f1-adb1-c32c8a2c9f50
 
 <pre>
 {
@@ -100,7 +94,7 @@ h2. Example case 4, searching for a parent record: collections?id=08b810c2-7c81-
 }
 </pre>
 
-h2. Example case 5, searching for a record without sibling or parent: collections?id=2bcf34b5-4e9a-431b-9e43-1eace6c873bd
+### Example case 5, searching for a record without sibling or parent: collections?id=2bcf34b5-4e9a-431b-9e43-1eace6c873bd
 
 <pre>
 {
