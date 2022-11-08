@@ -8,7 +8,7 @@ CloudFormation is used to provision and manage the deployment of AWS Infrastruct
 
 Note: the branch you are working on. Usually, 'dev' is the branch you will be working on.
 
-* Production CloudFormation scripts are on: [Github[(https://github.com/Canadian-Geospatial-Platform/geocore/tree/main/docs/cloudformation)
+* Production CloudFormation scripts are on: [Github](https://github.com/Canadian-Geospatial-Platform/geocore/tree/main/docs/cloudformation)
 
 Note: ensure there are no private information hardcoded in the CloudFormation scripts.
 
