@@ -23,7 +23,7 @@
 
 ## Lambdas and invocation (events and response)
 * [Collections API](Collections-API)
-* [Harvesting API](Harvesting-API)
+* [Harvesting/Reharvesting API](Harvesting-API)
 
 ## Troubleshooting
 
