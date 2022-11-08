@@ -14,7 +14,7 @@
 
 ## Administration
 * [Request for Change (RFC) Process (Prod)](Request-for-Change)
-* [APIs](APIs)
+* [API endpoints table](API-endpoints-table)
 * [Certificates](Certificates)
 
 ## System architecture
